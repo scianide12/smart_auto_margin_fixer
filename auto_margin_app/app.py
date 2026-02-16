@@ -1,9 +1,9 @@
 import streamlit as st
 
-from auto_margin_app import ui_layout
-from auto_margin_app import processor
-from auto_margin_app import paper_sizes
-from auto_margin_app import calibration_wizard
+from . import ui_layout
+from . import processor
+from . import paper_sizes
+from . import calibration_wizard
 
 
 def main() -> None:

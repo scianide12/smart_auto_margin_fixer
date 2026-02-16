@@ -1,9 +1,17 @@
+import os
+import sys
+
 import streamlit as st
 
-from . import ui_layout
-from . import processor
-from . import paper_sizes
-from . import calibration_wizard
+CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
+PARENT_DIR = os.path.dirname(CURRENT_DIR)
+if PARENT_DIR not in sys.path:
+    sys.path.insert(0, PARENT_DIR)
+
+from auto_margin_app import ui_layout
+from auto_margin_app import processor
+from auto_margin_app import paper_sizes
+from auto_margin_app import calibration_wizard
 
 
 def main() -> None:
